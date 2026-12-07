@@ -24,10 +24,3 @@ Soy estudiante de **Desarrollo de Aplicaciones Web (DAW)** apasionado por crear 
 </div>
 
 ---
-
-### 📊 Estadísticas de GitHub
-
-<div align="center">
-  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ficha06&theme=tokyonight" />
-  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ficha06&theme=tokyonight" />
-</div>
